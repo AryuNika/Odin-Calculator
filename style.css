@@ -1,0 +1,87 @@
+*{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+    }
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #fe5a1c;
+}
+
+.calculator {
+    height: fit-content;
+    width: 300px;
+    background-color: #031e88;
+    margin: 20px;
+    border: 15px solid #031e88;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#keypad{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    
+}
+
+#operator {
+    color: orangered;
+}
+
+#support {
+    color: orangered;
+}
+#number {
+    color: rgb(255, 255, 255);
+}
+#dot {
+    color: rgb(255, 255, 255);
+}
+
+#keypad button.equal {
+    background-color:orangered;
+    color: white;
+}
+
+#keypad button {
+    background-color: #33424f;
+    border-radius: 10px;
+    font-size: 25px;
+    padding: 16px;
+    width: calc(25% - 4px);
+    box-sizing: border-box;
+}
+
+#keypad button:active {
+    border: none;
+}
+
+.display{
+    white-space: nowrap;
+    word-break: break-all;
+    white-space: normal;
+    overflow-x: hidden;
+}
+
+#display-current{
+    font-size: 40px;
+}
+
+#display-formula{
+    padding-bottom: 10px;
+    font-size: 20px;
+    padding-left: 3px;
+}
+
+.container {
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    background-color: black;
+}
